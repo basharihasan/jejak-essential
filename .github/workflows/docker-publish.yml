@@ -15,7 +15,7 @@ name: Build & publish Docker image
 
 on:
   push:
-    branches: [ master ]
+    branches: [ president-custom ]
     paths-ignore:
       - "**.md"
       - "IMPLEMENTATION_PLAN.md"
@@ -29,7 +29,7 @@ env:
   # Ditulis tetap, tidak mengikuti github.repository: nama repo boleh berganti,
   # tetapi docker-compose dan server yang sudah berjalan menarik image dengan
   # nama ini. Kalau mengikuti nama repo, server diam-diam berhenti dapat pembaruan.
-  IMAGE_NAME: ghcr.io/basharihasan/jejak-lite
+  IMAGE_NAME: ghcr.io/president-university-medicine/jejak-essential
 
 jobs:
   build-and-push:
